@@ -1,0 +1,2 @@
+Newborn Round — prototype
+Upload the five web files to a static HTTPS host (e.g. GitHub Pages). Open URL in Safari, Share > Add to Home Screen. Open once online before testing airplane mode. No patient data in repository. Use fictional codes only; browser storage is not encrypted or guaranteed. Bilirubin values require internet and external PediTools verification/manual entry. Not validated for clinical use. Feeding targets are user-provided, final target carried forward.
